@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="535" viewBox="0 0 1080 535" role="img" aria-labelledby="title desc">
+<title id="title">Cross-sections of the competition model</title>
+<desc id="desc">Fitted Y fraction by gestational week. Each curve changes slope at week 20 by construction.</desc>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif"><rect x="1" y="1" width="1078" height="533" rx="18" fill="#f7faff" stroke="#cedeea"/>
+<text x="42" y="54" font-size="32" fill="#142d49" font-weight="700">Fitted Y-chromosome fraction</text>
+<text x="43" y="89" font-size="21" fill="#496779">Problem 1  /  Cross-sections at three fixed BMI values</text>
+<path d="M101 450H929" stroke="#d2dee9" stroke-width="1.5"/>
+<text x="80" y="457" fill="#456485" text-anchor="end" font-size="20">6%</text>
+<path d="M101 364H929" stroke="#d2dee9" stroke-width="1.5"/>
+<text x="80" y="371" fill="#456485" text-anchor="end" font-size="20">8%</text>
+<path d="M101 278H929" stroke="#d2dee9" stroke-width="1.5"/>
+<text x="80" y="285" fill="#456485" text-anchor="end" font-size="20">10%</text>
+<path d="M101 192H929" stroke="#d2dee9" stroke-width="1.5"/>
+<text x="80" y="199" fill="#456485" text-anchor="end" font-size="20">12%</text>
+<text x="101" y="482" fill="#456485" text-anchor="middle" font-size="19">12</text>
+<text x="193" y="482" fill="#456485" text-anchor="middle" font-size="19">14</text>
+<text x="285" y="482" fill="#456485" text-anchor="middle" font-size="19">16</text>
+<text x="377" y="482" fill="#456485" text-anchor="middle" font-size="19">18</text>
+<text x="469" y="482" fill="#456485" text-anchor="middle" font-size="19">20</text>
+<text x="561" y="482" fill="#456485" text-anchor="middle" font-size="19">22</text>
+<text x="653" y="482" fill="#456485" text-anchor="middle" font-size="19">24</text>
+<text x="745" y="482" fill="#456485" text-anchor="middle" font-size="19">26</text>
+<text x="837" y="482" fill="#456485" text-anchor="middle" font-size="19">28</text>
+<text x="929" y="482" fill="#456485" text-anchor="middle" font-size="19">30</text>
+<path d="M469 145V450" stroke="#778ba6" stroke-dasharray="6 6" stroke-width="2"/>
+<text x="469" y="132" text-anchor="middle" font-size="19" fill="#455775">Model knot</text>
+<text x="515" y="517" text-anchor="middle" font-size="20" fill="#253d5a">Gestational week</text>
+<path d="M101.00 264.59 Q285.00 224.51 469.00 374.32 Q699.00 112.43 929.00 199.70" fill="none" stroke="#087c7a" stroke-width="4.5" stroke-linecap="round"/>
+<circle cx="469" cy="374.3" r="6" stroke="#fff" stroke-width="2" fill="#087c7a"/>
+<text x="947" y="206.7" fill="#087c7a" font-weight="600" font-size="21">BMI 20</text>
+<path d="M101.00 340.13 Q285.00 274.46 469.00 398.68 Q699.00 158.20 929.00 266.88" fill="none" stroke="#295eb6" stroke-width="4.5" stroke-linecap="round"/>
+<circle cx="469" cy="398.7" r="6" stroke="#fff" stroke-width="2" fill="#295eb6"/>
+<text x="947" y="273.9" fill="#295eb6" font-weight="600" font-size="21">BMI 26</text>
+<path d="M101.00 414.13 Q285.00 322.86 469.00 421.49 Q699.00 202.42 929.00 332.52" fill="none" stroke="#a55532" stroke-width="4.5" stroke-linecap="round"/>
+<circle cx="469" cy="421.5" r="6" stroke="#fff" stroke-width="2" fill="#a55532"/>
+<text x="947" y="339.5" fill="#a55532" font-weight="600" font-size="21">BMI 32</text></g>
+</svg>

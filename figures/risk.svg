@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 467" width="1080" height="467" role="img" aria-labelledby="t d">
+<title id="t">Why 9 out of 9 can lose to 31 out of 32</title>
+<desc id="d">The two scores rank the same pair of thresholds in opposite orders. A lower score is better.</desc>
+<rect x="1" y="1" width="1078" height="465" rx="20" fill="#f7faff" stroke="#cedeea"/>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<text x="42" y="50" font-size="18" font-weight="700" fill="#00675e" text-anchor="start">02   /   TIMING MODEL     +     GROUP 1</text>
+<text x="40" y="103" font-size="40" font-weight="700" fill="#112d45" text-anchor="start">When does a perfect sample lose?</text>
+<text x="42" y="144" font-size="23" font-weight="500" fill="#415e77" text-anchor="start">The smaller sample looks better until we account for uncertainty.</text>
+<text x="42" y="203" font-size="20" font-weight="600" fill="#112d45" text-anchor="start">Retained records</text>
+<text x="512" y="203" font-size="19" font-weight="600" fill="#112d45" text-anchor="middle">Observed</text>
+<text x="664" y="203" font-size="19" font-weight="600" fill="#112d45" text-anchor="middle">Lower bound</text>
+<text x="825" y="203" font-size="19" font-weight="600" fill="#112d45" text-anchor="middle">Raw score</text>
+<text x="977" y="203" font-size="19" font-weight="600" fill="#112d45" text-anchor="middle">Cautious score</text>
+<path d="M42 220H1038 M42 389H1038" stroke="#cddce8" stroke-width="2"/>
+<text x="42" y="272" font-size="20" font-weight="500" fill="#112d45" text-anchor="start">Week ≥ 24</text>
+<circle cx="172.0" cy="257" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="183.6" cy="257" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="195.2" cy="257" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="206.8" cy="257" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="218.4" cy="257" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="230.0" cy="257" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="241.6" cy="257" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="253.2" cy="257" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="264.8" cy="257" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="276.4" cy="257" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="288.0" cy="257" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="299.6" cy="257" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="311.2" cy="257" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="322.8" cy="257" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="334.4" cy="257" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="346.0" cy="257" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="172.0" cy="273" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="183.6" cy="273" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="195.2" cy="273" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="206.8" cy="273" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="218.4" cy="273" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="230.0" cy="273" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="241.6" cy="273" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="253.2" cy="273" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="264.8" cy="273" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="276.4" cy="273" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="288.0" cy="273" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="299.6" cy="273" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="311.2" cy="273" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="322.8" cy="273" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="334.4" cy="273" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="346.0" cy="273" r="4.1" fill="white" stroke="#087970"/>
+<text x="418" y="272" font-size="21" font-weight="600" fill="#112d45" text-anchor="end">31/32</text>
+<text x="512" y="273" font-size="24" font-weight="500" fill="#112d45" text-anchor="middle">96.9%</text>
+<text x="664" y="273" font-size="24" font-weight="500" fill="#112d45" text-anchor="middle">84.3%</text>
+<text x="825" y="274" font-size="25" font-weight="400" fill="#112d45" text-anchor="middle">0.2271</text>
+<rect x="916" y="241" width="122" height="48" rx="10" fill="#ceeee7"/>
+<text x="977" y="274" font-size="25" font-weight="700" fill="#00675e" text-anchor="middle">0.3155</text>
+<text x="42" y="352" font-size="20" font-weight="500" fill="#112d45" text-anchor="start">Week ≥ 25</text>
+<circle cx="172.0" cy="345" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="183.6" cy="345" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="195.2" cy="345" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="206.8" cy="345" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="218.4" cy="345" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="230.0" cy="345" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="241.6" cy="345" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="253.2" cy="345" r="4.1" fill="#13897c" stroke="#087970"/>
+<circle cx="264.8" cy="345" r="4.1" fill="#13897c" stroke="#087970"/>
+<text x="418" y="352" font-size="21" font-weight="600" fill="#112d45" text-anchor="end">9/9</text>
+<text x="512" y="353" font-size="24" font-weight="500" fill="#112d45" text-anchor="middle">100.0%</text>
+<text x="664" y="353" font-size="24" font-weight="500" fill="#112d45" text-anchor="middle">70.1%</text>
+<rect x="764" y="321" width="122" height="48" rx="10" fill="#ceeee7"/>
+<text x="825" y="354" font-size="25" font-weight="700" fill="#00675e" text-anchor="middle">0.2211</text>
+<text x="977" y="354" font-size="25" font-weight="400" fill="#112d45" text-anchor="middle">0.4305</text>
+<text x="42" y="434" font-size="19" font-weight="500" fill="#415e77" text-anchor="start">Filled dots = yes. The rows overlap.</text>
+<text x="1038" y="434" font-size="19" font-weight="600" fill="#00675e" text-anchor="end">Green shading marks the lower score in each column.</text>
+</g></svg>

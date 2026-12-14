@@ -29,6 +29,19 @@ python3 ranks.py local/input.csv
 
 Use headers `week,bmi,y_fraction` or `检测孕周,孕妇BMI,Y染色体浓度`. This optional step requires a separate, authorized local input. The plotted grid contains fitted values and cannot reproduce the sample correlations. No individual records are included here.
 
+## Timing example
+
+We selected two rows of Group1 from [the team's threshold scan](https://github.com/cyzChen1362/CUMCM2025C/blob/5b23eb689001c238aa0ea21f9035943fdc10c719/Original_Code/Question_2/risk_by_week_all_groups.csv#L652-L702), lines 652 and 702, after the contest. The rows retain records at or beyond each threshold. The second set is a subset of the first. The counts of “yes” labels are recoverable from `n × p_hat`.
+
+| Threshold | Yes / retained | Raw score | Conservative score |
+| :--- | :--- | ---: | ---: |
+| 24 | 31 / 32 | 0.227138 | 0.315475 |
+| 25 | 9 / 9 | 0.221053 | 0.430460 |
+
+[The original script](https://github.com/cyzChen1362/CUMCM2025C/blob/5b23eb689001c238aa0ea21f9035943fdc10c719/Original_Code/Question_2/Risk_Function.py) minimizes `0.7 × (1 − p) + 0.3 × (week − 11) / 19`. The raw version uses the observed fraction. The conservative version uses the lower endpoint of the Wilson interval (z = 1.96). The “yes” label comes from the team's input table. These scores describe a contest objective. They do not quantify individual risk. The calculation treats records as independent for the interval and does not adjust for possible repeated measurements.
+
+[The regression tests](test_risk.py) compare the calculation to both saved scores and both lower bounds to 12 decimal places. [Run the example](risk.py) with `python3 risk.py` to rebuild the figure from aggregate counts.
+
 ## Scope
 
 The independent Python implementation, tests and artwork in this repository were prepared after the contest. The award belongs to the team’s original submission. See [the team record](https://github.com/cyzChen1362/CUMCM2025C/blob/5b23eb689001c238aa0ea21f9035943fdc10c719/README.md#L45-L94) for the division of work. The original Python and MATLAB scripts for all four problems retain their own data, path and software requirements.
